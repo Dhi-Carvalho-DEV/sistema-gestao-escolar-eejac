@@ -188,3 +188,35 @@ docs: adiciona dicionario de dados
 **Responsável:** [AUT-001](../AUTHORS.md)
 
 **Status:** ✅ Aprovado
+
+
+## C-008
+
+**Data:** 2026-12-29
+
+**Tipo:** Arquitetura de Sistema
+
+**Commit**
+
+```text
+docs: adiciona arquitetura geral do sistema
+```
+
+**Documento**
+
+| Arquivo | Versão |
+|---|---|
+| docs/arquitetura/arquitetura-geral.md | 1.0 |
+
+**Descrição**
+
+- Documento de arquitetura geral elaborado e aprovado.
+- Definida a arquitetura cliente-servidor em três camadas.
+- Estabelecida a aplicação modular como organização inicial do sistema.
+- Definidas as tecnologias principais do projeto.
+- Estabelecidas diretrizes de comunicação, armazenamento, segurança e auditoria.
+- Registradas as decisões técnicas que serão detalhadas nos próximos documentos.
+
+**Responsável:** [AUT-001](../AUTHORS.md)
+
+**Status:** ✅ Aprovado

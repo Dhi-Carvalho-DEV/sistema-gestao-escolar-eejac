@@ -19,10 +19,10 @@ Diretório: `docs/modelagem/`
 
 | Código | Documento | Arquivo | Status |
 |---|---|---|---|
-| DOC-001 | Modelagem Conceitual | `modelagem-conceitual.md` | Aprovado |
-| DOC-002 | Modelo Entidade-Relacionamento | `modelo-der.md` | Aprovado |
-| DOC-003 | Diagrama UML | `diagrama-uml.md` | Aprovado |
-| DOC-004 | Dicionário de Dados | `dicionario-dados.md` | Aprovado |
+| DOC-001 | Modelagem Conceitual | `modelagem-conceitual.md` | Aprovado — Versão 1.0 |
+| DOC-002 | Modelo Entidade-Relacionamento | `modelo-der.md` | Aprovado — Versão 1.3 |
+| DOC-003 | Diagrama UML | `diagrama-uml.md` | Aprovado — Versão 1.0 |
+| DOC-004 | Dicionário de Dados | `dicionario-dados.md` | Aprovado — Versão 1.1 |
 
 ## 3. Arquitetura do sistema
 
@@ -30,7 +30,7 @@ Diretório: `docs/arquitetura/`
 
 | Código | Documento | Arquivo | Status |
 |---|---|---|---|
-| DOC-005 | Arquitetura Geral | `arquitetura-geral.md` | Pendente |
+| DOC-005 | Arquitetura Geral | `arquitetura-geral.md` | Aprovado — Versão 1.0 |
 | DOC-006 | Arquitetura Frontend | `arquitetura-frontend.md` | Pendente |
 | DOC-007 | Arquitetura Backend | `arquitetura-backend.md` | Pendente |
 | DOC-008 | Arquitetura do Banco de Dados | `arquitetura-banco-dados.md` | Pendente |
@@ -80,6 +80,6 @@ Cada alteração aprovada deverá possuir um identificador único e informaçõe
 
 **Fase atual:** Planejamento e modelagem.
 
-**Última documentação aprovada:** DOC-001 — Modelagem Conceitual.
+**Última documentação aprovada:** DOC-005 — Arquitetura Geral.
 
-**Próximo documento:** DOC-002 — Modelo Entidade-Relacionamento.
+**Próximo documento:** DOC-006 — Arquitetura Frontend.
