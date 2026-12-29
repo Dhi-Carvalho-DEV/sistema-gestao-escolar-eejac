@@ -220,3 +220,36 @@ docs: adiciona arquitetura geral do sistema
 **Responsável:** [AUT-001](../AUTHORS.md)
 
 **Status:** ✅ Aprovado
+
+
+## C-009
+
+**Data:** 2026-12-29
+
+**Tipo:** Arquitetura Frontend
+
+**Commit**
+
+```text
+docs: adiciona arquitetura frontend
+```
+
+**Documento**
+
+| Arquivo | Versão |
+|---|---|
+| docs/arquitetura/arquitetura-frontend.md | 1.0 |
+
+**Descrição**
+
+- Documento de arquitetura frontend elaborado e aprovado.
+- Definido o uso de HTML5, CSS3 e JavaScript puro.
+- Estabelecida a organização modular do frontend.
+- Definida a estrutura de páginas, componentes, serviços e utilitários.
+- Estabelecidas diretrizes de comunicação com a API REST.
+- Documentados padrões de responsividade, acessibilidade, segurança e testes.
+- Mantida a decisão de não utilizar frameworks frontend nesta etapa.
+
+**Responsável:** [AUT-001](../AUTHORS.md)
+
+**Status:** ✅ Aprovado

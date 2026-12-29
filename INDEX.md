@@ -31,7 +31,7 @@ Diretório: `docs/arquitetura/`
 | Código | Documento | Arquivo | Status |
 |---|---|---|---|
 | DOC-005 | Arquitetura Geral | `arquitetura-geral.md` | Aprovado — Versão 1.0 |
-| DOC-006 | Arquitetura Frontend | `arquitetura-frontend.md` | Pendente |
+| DOC-006 | Arquitetura Frontend | `arquitetura-frontend.md` | Aprovado — Versão 1.0 |
 | DOC-007 | Arquitetura Backend | `arquitetura-backend.md` | Pendente |
 | DOC-008 | Arquitetura do Banco de Dados | `arquitetura-banco-dados.md` | Pendente |
 
