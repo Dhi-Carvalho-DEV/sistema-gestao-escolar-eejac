@@ -124,3 +124,35 @@ docs: adiciona modelo entidade-relacionamento
 **Responsável:** [AUT-001](../AUTHORS.md)
 
 **Status:** ✅ Aprovado
+
+
+## C-006
+
+**Data:** 2026-12-29
+
+**Tipo:** Modelagem UML
+
+**Commit**
+
+```text
+docs: adiciona diagramas UML do sistema
+```
+
+**Documento**
+
+| Arquivo | Versão |
+|---|---|
+| `docs/modelagem/diagrama-uml.md` | 1.0 |
+
+**Descrição**
+
+- Adiciona os diagramas UML do Sistema de Gestão Escolar.
+- Representa as classes de cadastro e estrutura escolar.
+- Representa os relacionamentos da vida acadêmica.
+- Estrutura os diagramas de arquivo físico, digital e declarações.
+- Representa usuários, perfis, permissões e auditoria.
+- Documenta as responsabilidades das classes e regras gerais de relacionamento.
+
+**Responsável:** [AUT-001](../AUTHORS.md)
+
+**Status:** ✅ Aprovado

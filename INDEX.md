@@ -21,7 +21,7 @@ Diretório: `docs/modelagem/`
 |---|---|---|---|
 | DOC-001 | Modelagem Conceitual | `modelagem-conceitual.md` | Aprovado |
 | DOC-002 | Modelo Entidade-Relacionamento | `modelo-der.md` | Aprovado |
-| DOC-003 | Diagrama UML | `diagrama-uml.md` | Pendente |
+| DOC-003 | Diagrama UML | `diagrama-uml.md` | Aprovado |
 | DOC-004 | Dicionário de Dados | `dicionario-dados.md` | Pendente |
 
 ## 3. Arquitetura do sistema
