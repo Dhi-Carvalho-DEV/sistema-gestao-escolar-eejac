@@ -156,3 +156,35 @@ docs: adiciona diagramas UML do sistema
 **Responsável:** [AUT-001](../AUTHORS.md)
 
 **Status:** ✅ Aprovado
+
+
+## C-007
+
+**Data:** 2026-12-29
+
+**Tipo:** Modelagem de Dados
+
+**Commit**
+
+```text
+docs: adiciona dicionario de dados
+```
+
+**Documento**
+
+| Arquivo | Versão |
+|---|---|
+| docs/modelagem/dicionario-dados.md | 1.1 |
+
+**Descrição**
+
+- Criação do dicionário de dados do Sistema de Gestão Escolar.
+- Definição dos atributos, tipos de dados e restrições das entidades.
+- Documentação dos registros diários de frequência e lançamentos retroativos.
+- Definição do controle de alterações e auditoria da frequência.
+- Documentação das avaliações e notas sem fórmulas de cálculo definidas.
+- Definição da relação entre documentos digitais, pastas e caixas físicas.
+
+**Responsável:** [AUT-001](../AUTHORS.md)
+
+**Status:** ✅ Aprovado
