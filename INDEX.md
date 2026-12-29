@@ -9,9 +9,9 @@ Seu objetivo é facilitar a localização dos documentos, acompanhar o andamento
 | Documento | Arquivo | Status |
 |---|---|---|
 | Apresentação do projeto | `../README.md` | Aprovado |
-| Autores e colaboradores | `../AUTHORS.md` | Em elaboração |
-| Índice da documentação | `../INDEX.md` | Em elaboração |
-| Histórico de alterações | `../HISTORY.md` | Em elaboração |
+| Autores e colaboradores | `../AUTHORS.md` | Aprovado |
+| Índice da documentação | `../INDEX.md` | Aprovado |
+| Histórico de alterações | `../HISTORY.md` | Aprovado |
 
 ## 2. Modelagem de dados
 
@@ -20,7 +20,7 @@ Diretório: `docs/modelagem/`
 | Código | Documento | Arquivo | Status |
 |---|---|---|---|
 | DOC-001 | Modelagem Conceitual | `modelagem-conceitual.md` | Aprovado |
-| DOC-002 | Modelo Entidade-Relacionamento | `modelo-der.md` | Pendente |
+| DOC-002 | Modelo Entidade-Relacionamento | `modelo-der.md` | Aprovado |
 | DOC-003 | Diagrama UML | `diagrama-uml.md` | Pendente |
 | DOC-004 | Dicionário de Dados | `dicionario-dados.md` | Pendente |
 

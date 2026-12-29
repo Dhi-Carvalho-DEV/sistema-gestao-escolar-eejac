@@ -91,3 +91,36 @@ docs: aprova modelagem conceitual
 **Responsável:** [AUT-001](../AUTHORS.md)
 
 **Status:** ✅ Aprovado
+
+
+## C-005
+
+**Data:** 2026-12-29
+
+**Tipo:** Modelagem de Dados
+
+**Commit**
+
+```text
+docs: adiciona modelo entidade-relacionamento
+```
+
+**Documento**
+
+| Arquivo | Versão |
+|---|---|
+| `docs/modelagem/modelo-der.md` | 1.3 |
+
+**Descrição**
+
+- Adiciona o modelo entidade-relacionamento do Sistema de Gestão Escolar.
+- Define as entidades, atributos, chaves e relacionamentos.
+- Contempla cadastros de alunos, responsáveis e funcionários.
+- Estrutura o histórico escolar, frequência diária e avaliações.
+- Define a organização do arquivo físico e digital.
+- Contempla declarações, usuários, permissões e auditoria.
+- Registra as regras de negócio e restrições de integridade.
+
+**Responsável:** [AUT-001](../AUTHORS.md)
+
+**Status:** ✅ Aprovado
